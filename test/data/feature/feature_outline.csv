@@ -1,0 +1,11 @@
+ID,Feature
+0,library
+1,problem
+2,num_variables
+3,num_constraints
+4,num_integers
+5,num_nonlinear_terms
+6,max_degree
+7,density
+8,bound_range
+9,obj_coefficient_range
